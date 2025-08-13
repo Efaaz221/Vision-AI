@@ -1,0 +1,27 @@
+# Core Python libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Computer vision
+opencv-python
+
+# Deep learning
+tensorflow
+keras
+
+# Model evaluation
+scikit-learn
+
+# Jupyter support
+notebook
+
+# Image augmentation
+imgaug
+
+# For saving/loading models
+h5py
+
+# Optional: progress bars
+tqdm

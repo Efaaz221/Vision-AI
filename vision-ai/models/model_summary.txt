@@ -1,0 +1,9 @@
+Layer (type)                 Output Shape              Param #
+=================================================================
+conv2d (Conv2D)              (None, 30, 30, 32)        896
+max_pooling2d (MaxPooling2D) (None, 15, 15, 32)        0
+...
+=================================================================
+Total params: 119,482
+Trainable params: 119,482
+Non-trainable params: 0
